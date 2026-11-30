@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-29T18:43:08.384Z",
-  "durationSeconds": 22.4,
+  "generatedAt": "2026-11-30T23:26:34.915Z",
+  "durationSeconds": 21.2,
   "feedsTotal": 168,
-  "feedsOk": 146,
-  "feedsFailed": 22,
-  "itemsTotal": 2452,
-  "itemsCarriedForward": 360,
-  "droppedDuplicates": 247,
+  "feedsOk": 158,
+  "feedsFailed": 10,
+  "itemsTotal": 2486,
+  "itemsCarriedForward": 108,
+  "droppedDuplicates": 298,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 287,
+  "droppedOlderThan120Days": 285,
   "perSourceCap": 30,
-  "feedJsonBytes": 1756242,
+  "feedJsonBytes": 1779964,
   "failures": [
     {
       "id": "loc-the-signal",
@@ -67,90 +67,6 @@
       "url": "https://blogs.loc.gov/law/feed/",
       "error": "HTTP 429",
       "carriedForward": 10
-    },
-    {
-      "id": "cafc-opinions",
-      "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
-      "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 1
-    },
-    {
-      "id": "arxiv-astro-ph",
-      "name": "arXiv (Astrophysics)",
-      "url": "https://rss.arxiv.org/rss/astro-ph",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 30
-    },
-    {
-      "id": "arxiv-astro-ph-co",
-      "name": "arXiv (Cosmology & Nongalactic Astrophysics)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.CO",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 23
-    },
-    {
-      "id": "arxiv-astro-ph-ep",
-      "name": "arXiv (Earth & Planetary Astrophysics)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.EP",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 15
-    },
-    {
-      "id": "arxiv-astro-ph-ga",
-      "name": "arXiv (Astrophysics of Galaxies)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.GA",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 23
-    },
-    {
-      "id": "arxiv-astro-ph-he",
-      "name": "arXiv (High Energy Astrophysical Phenomena)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.HE",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 18
-    },
-    {
-      "id": "arxiv-astro-ph-im",
-      "name": "arXiv (Instrumentation & Methods for Astrophysics)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.IM",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 13
-    },
-    {
-      "id": "arxiv-astro-ph-sr",
-      "name": "arXiv (Solar & Stellar Astrophysics)",
-      "url": "https://rss.arxiv.org/rss/astro-ph.SR",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 11
-    },
-    {
-      "id": "arxiv-quant-ph",
-      "name": "arXiv Quantum Physics Preprints",
-      "url": "https://rss.arxiv.org/rss/quant-ph",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 30
-    },
-    {
-      "id": "arxiv-q-bio",
-      "name": "arXiv Quantitative Biology Preprints",
-      "url": "https://rss.arxiv.org/rss/q-bio",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 29
-    },
-    {
-      "id": "arxiv-stat-ml",
-      "name": "arXiv Statistical Machine Learning Preprints",
-      "url": "https://rss.arxiv.org/rss/stat.ML",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 29
-    },
-    {
-      "id": "arxiv-cs-ai",
-      "name": "arXiv Artificial Intelligence Preprints",
-      "url": "https://rss.arxiv.org/rss/cs.AI",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 30
     },
     {
       "id": "bmj-recent",
