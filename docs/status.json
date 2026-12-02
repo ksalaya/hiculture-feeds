@@ -1,30 +1,23 @@
 {
-  "generatedAt": "2026-11-30T23:26:34.915Z",
-  "durationSeconds": 21.2,
+  "generatedAt": "2026-12-02T08:00:27.372Z",
+  "durationSeconds": 20.7,
   "feedsTotal": 168,
-  "feedsOk": 158,
-  "feedsFailed": 10,
-  "itemsTotal": 2486,
-  "itemsCarriedForward": 108,
-  "droppedDuplicates": 298,
+  "feedsOk": 156,
+  "feedsFailed": 12,
+  "itemsTotal": 2472,
+  "itemsCarriedForward": 137,
+  "droppedDuplicates": 315,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 285,
+  "droppedOlderThan120Days": 284,
   "perSourceCap": 30,
-  "feedJsonBytes": 1779964,
+  "feedJsonBytes": 1769223,
   "failures": [
     {
-      "id": "loc-the-signal",
-      "name": "Library of Congress (The Signal)",
-      "url": "https://blogs.loc.gov/thesignal/feed",
-      "error": "HTTP 429",
-      "carriedForward": 10
-    },
-    {
-      "id": "loc-bookmarked",
-      "name": "Library of Congress (Bookmarked)",
-      "url": "https://blogs.loc.gov/bookmarked/feed/?ea=enable",
-      "error": "HTTP 429",
-      "carriedForward": 7
+      "id": "daily-nous",
+      "name": "Daily Nous",
+      "url": "https://dailynous.com/feed/",
+      "error": "timeout after 20s",
+      "carriedForward": 9
     },
     {
       "id": "gutenberg-new",
@@ -44,7 +37,7 @@
       "id": "research-catalogue",
       "name": "Research Catalogue",
       "url": "https://www.researchcatalogue.net/feed",
-      "error": "timeout after 20s",
+      "error": "response exceeds 3145728 bytes",
       "carriedForward": 0
     },
     {
@@ -62,10 +55,24 @@
       "carriedForward": 10
     },
     {
-      "id": "loc-law-blog",
-      "name": "Library of Congress (In Custodia Legis)",
-      "url": "https://blogs.loc.gov/law/feed/",
-      "error": "HTTP 429",
+      "id": "washington-supreme-opinions",
+      "name": "Washington Supreme Court Opinions",
+      "url": "https://www.courts.wa.gov/opinions/rssSCOpinionsFeed.cfm",
+      "error": "network error (ENOTFOUND)",
+      "carriedForward": 1
+    },
+    {
+      "id": "justia-ca-supreme-opinions",
+      "name": "Justia (CA Supreme Court Opinion Summaries)",
+      "url": "https://californiasupremecourtopinions.justia.com/feed/",
+      "error": "HTTP 403",
+      "carriedForward": 10
+    },
+    {
+      "id": "justia-ca-court-of-appeal-opinions",
+      "name": "Justia (CA Court of Appeal Opinion Summaries)",
+      "url": "https://californiacourtofappealopinions.justia.com/feed/",
+      "error": "HTTP 403",
       "carriedForward": 10
     },
     {
@@ -81,6 +88,13 @@
       "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
       "error": "HTTP 403",
       "carriedForward": 29
+    },
+    {
+      "id": "un-news-culture",
+      "name": "UN News: Culture and Education",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 26
     }
   ]
 }
