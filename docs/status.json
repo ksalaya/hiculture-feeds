@@ -1,24 +1,17 @@
 {
-  "generatedAt": "2026-12-02T08:00:27.372Z",
-  "durationSeconds": 20.7,
+  "generatedAt": "2026-12-03T12:39:21.813Z",
+  "durationSeconds": 22.2,
   "feedsTotal": 168,
-  "feedsOk": 156,
-  "feedsFailed": 12,
+  "feedsOk": 158,
+  "feedsFailed": 10,
   "itemsTotal": 2472,
-  "itemsCarriedForward": 137,
-  "droppedDuplicates": 315,
+  "itemsCarriedForward": 102,
+  "droppedDuplicates": 309,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 284,
+  "droppedOlderThan120Days": 285,
   "perSourceCap": 30,
-  "feedJsonBytes": 1769223,
+  "feedJsonBytes": 1768933,
   "failures": [
-    {
-      "id": "daily-nous",
-      "name": "Daily Nous",
-      "url": "https://dailynous.com/feed/",
-      "error": "timeout after 20s",
-      "carriedForward": 9
-    },
     {
       "id": "gutenberg-new",
       "name": "Project Gutenberg (New eBooks)",
@@ -37,7 +30,7 @@
       "id": "research-catalogue",
       "name": "Research Catalogue",
       "url": "https://www.researchcatalogue.net/feed",
-      "error": "response exceeds 3145728 bytes",
+      "error": "timeout after 20s",
       "carriedForward": 0
     },
     {
@@ -58,7 +51,7 @@
       "id": "washington-supreme-opinions",
       "name": "Washington Supreme Court Opinions",
       "url": "https://www.courts.wa.gov/opinions/rssSCOpinionsFeed.cfm",
-      "error": "network error (ENOTFOUND)",
+      "error": "no items parsed (content-type text/xml)",
       "carriedForward": 1
     },
     {
@@ -88,13 +81,6 @@
       "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
       "error": "HTTP 403",
       "carriedForward": 29
-    },
-    {
-      "id": "un-news-culture",
-      "name": "UN News: Culture and Education",
-      "url": "https://news.un.org/feed/subscribe/en/news/topic/culture-and-education/feed/rss.xml",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 26
     }
   ]
 }
