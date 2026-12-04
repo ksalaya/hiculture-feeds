@@ -1,22 +1,29 @@
 {
-  "generatedAt": "2026-12-03T12:39:21.813Z",
-  "durationSeconds": 22.2,
+  "generatedAt": "2026-12-04T19:06:43.292Z",
+  "durationSeconds": 23.1,
   "feedsTotal": 168,
   "feedsOk": 158,
   "feedsFailed": 10,
-  "itemsTotal": 2472,
-  "itemsCarriedForward": 102,
-  "droppedDuplicates": 309,
+  "itemsTotal": 2481,
+  "itemsCarriedForward": 83,
+  "droppedDuplicates": 303,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 285,
+  "droppedOlderThan120Days": 282,
   "perSourceCap": 30,
-  "feedJsonBytes": 1768933,
+  "feedJsonBytes": 1774976,
   "failures": [
+    {
+      "id": "scipost-publications",
+      "name": "SciPost Publications",
+      "url": "https://scipost.org/rss/publications/",
+      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
+      "carriedForward": 10
+    },
     {
       "id": "gutenberg-new",
       "name": "Project Gutenberg (New eBooks)",
       "url": "https://www.gutenberg.org/cache/epub/feeds/today.rss",
-      "error": "HTTP 503",
+      "error": "no items parsed (content-type application/rss+xml)",
       "carriedForward": 11
     },
     {
@@ -74,13 +81,6 @@
       "url": "https://www.bmj.com/rss/recent.xml",
       "error": "HTTP 404",
       "carriedForward": 6
-    },
-    {
-      "id": "annals-internal-medicine",
-      "name": "Annals of Internal Medicine",
-      "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
-      "error": "HTTP 403",
-      "carriedForward": 29
     }
   ]
 }
