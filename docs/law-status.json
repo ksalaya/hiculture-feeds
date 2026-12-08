@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T23:50:48.279Z",
-  "durationSeconds": 6.7,
-  "lawLibraryJsonBytes": 251267,
+  "generatedAt": "2026-12-08T21:57:33.206Z",
+  "durationSeconds": 7.8,
+  "lawLibraryJsonBytes": 250599,
   "updates": [
     {
       "id": "published-opinions",
       "ok": true,
-      "count": 46
+      "count": 45
     },
     {
       "id": "rules-updates",
