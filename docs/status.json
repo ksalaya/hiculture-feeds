@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-10T00:55:58.939Z",
-  "durationSeconds": 21.4,
+  "generatedAt": "2026-12-11T03:32:16.152Z",
+  "durationSeconds": 21.6,
   "feedsTotal": 168,
-  "feedsOk": 158,
-  "feedsFailed": 10,
-  "itemsTotal": 2472,
-  "itemsCarriedForward": 101,
-  "droppedDuplicates": 327,
+  "feedsOk": 157,
+  "feedsFailed": 11,
+  "itemsTotal": 2469,
+  "itemsCarriedForward": 120,
+  "droppedDuplicates": 342,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 275,
+  "droppedOlderThan120Days": 268,
   "perSourceCap": 30,
-  "feedJsonBytes": 1764413,
+  "feedJsonBytes": 1764995,
   "failures": [
     {
       "id": "gutenberg-new",
@@ -67,6 +67,13 @@
       "url": "https://californiacourtofappealopinions.justia.com/feed/",
       "error": "HTTP 403",
       "carriedForward": 10
+    },
+    {
+      "id": "fed-press-all-v3",
+      "name": "Federal Reserve Board — Press Releases (All)",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "error": "HTTP 404",
+      "carriedForward": 19
     },
     {
       "id": "bmj-recent",
