@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T03:32:16.152Z",
-  "durationSeconds": 21.6,
+  "generatedAt": "2026-12-12T03:25:01.933Z",
+  "durationSeconds": 28.1,
   "feedsTotal": 168,
-  "feedsOk": 157,
-  "feedsFailed": 11,
-  "itemsTotal": 2469,
-  "itemsCarriedForward": 120,
-  "droppedDuplicates": 342,
+  "feedsOk": 158,
+  "feedsFailed": 10,
+  "itemsTotal": 2484,
+  "itemsCarriedForward": 101,
+  "droppedDuplicates": 332,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 268,
+  "droppedOlderThan120Days": 271,
   "perSourceCap": 30,
-  "feedJsonBytes": 1764995,
+  "feedJsonBytes": 1773827,
   "failures": [
     {
       "id": "gutenberg-new",
@@ -30,7 +30,7 @@
       "id": "research-catalogue",
       "name": "Research Catalogue",
       "url": "https://www.researchcatalogue.net/feed",
-      "error": "timeout after 20s",
+      "error": "response exceeds 3145728 bytes",
       "carriedForward": 0
     },
     {
@@ -51,7 +51,7 @@
       "id": "washington-supreme-opinions",
       "name": "Washington Supreme Court Opinions",
       "url": "https://www.courts.wa.gov/opinions/rssSCOpinionsFeed.cfm",
-      "error": "no items parsed (content-type text/xml)",
+      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
       "carriedForward": 1
     },
     {
@@ -67,13 +67,6 @@
       "url": "https://californiacourtofappealopinions.justia.com/feed/",
       "error": "HTTP 403",
       "carriedForward": 10
-    },
-    {
-      "id": "fed-press-all-v3",
-      "name": "Federal Reserve Board — Press Releases (All)",
-      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "error": "HTTP 404",
-      "carriedForward": 19
     },
     {
       "id": "bmj-recent",
