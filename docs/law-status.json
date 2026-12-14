@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T02:02:23.682Z",
-  "durationSeconds": 55.1,
-  "lawLibraryJsonBytes": 251540,
+  "generatedAt": "2026-12-14T01:56:51.297Z",
+  "durationSeconds": 8.7,
+  "lawLibraryJsonBytes": 251538,
   "updates": [
     {
       "id": "published-opinions",
@@ -47,14 +47,14 @@
   },
   "rules": {
     "listed": 39,
-    "due": 39,
-    "ok": 39,
+    "due": 0,
+    "ok": 0,
     "failed": 0,
     "skipped": 0,
     "keptPrevious": 0,
-    "notDue": 0,
+    "notDue": 39,
     "userAgent": {
-      "app": 39,
+      "app": 0,
       "browser": 0
     },
     "blocked": null
