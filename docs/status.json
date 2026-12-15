@@ -1,22 +1,29 @@
 {
-  "generatedAt": "2026-12-14T01:56:50.669Z",
-  "durationSeconds": 21.7,
+  "generatedAt": "2026-12-15T07:42:15.384Z",
+  "durationSeconds": 23.1,
   "feedsTotal": 168,
-  "feedsOk": 145,
-  "feedsFailed": 23,
-  "itemsTotal": 2467,
-  "itemsCarriedForward": 364,
-  "droppedDuplicates": 257,
+  "feedsOk": 133,
+  "feedsFailed": 35,
+  "itemsTotal": 2472,
+  "itemsCarriedForward": 457,
+  "droppedDuplicates": 262,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 276,
+  "droppedOlderThan120Days": 267,
   "perSourceCap": 30,
-  "feedJsonBytes": 1761677,
+  "feedJsonBytes": 1767407,
   "failures": [
+    {
+      "id": "scipost-publications",
+      "name": "SciPost Publications",
+      "url": "https://scipost.org/rss/publications/",
+      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
+      "carriedForward": 10
+    },
     {
       "id": "apa-blog",
       "name": "APA Blog",
       "url": "https://blog.apaonline.org/feed/",
-      "error": "timeout after 20s",
+      "error": "HTTP 429",
       "carriedForward": 5
     },
     {
@@ -53,13 +60,6 @@
       "url": "https://archpaper.com/feed",
       "error": "HTTP 403",
       "carriedForward": 10
-    },
-    {
-      "id": "cafc-opinions",
-      "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
-      "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
-      "error": "HTTP 404",
-      "carriedForward": 1
     },
     {
       "id": "washington-supreme-opinions",
@@ -160,18 +160,102 @@
       "carriedForward": 10
     },
     {
-      "id": "bmj-recent",
-      "name": "The BMJ",
-      "url": "https://www.bmj.com/rss/recent.xml",
-      "error": "HTTP 404",
-      "carriedForward": 6
+      "id": "dol-news-releases",
+      "name": "U.S. Department of Labor (News Releases)",
+      "url": "https://www.dol.gov/rss/releases.xml",
+      "error": "HTTP 403",
+      "carriedForward": 10
     },
     {
-      "id": "annals-internal-medicine",
-      "name": "Annals of Internal Medicine",
-      "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
+      "id": "bls-latest-numbers",
+      "name": "BLS (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
       "error": "HTTP 403",
-      "carriedForward": 28
+      "carriedForward": 1
+    },
+    {
+      "id": "sec-litigation-releases-rss-v3",
+      "name": "SEC — Litigation Releases (RSS)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/rss",
+      "error": "HTTP 403",
+      "carriedForward": 25
+    },
+    {
+      "id": "bls-latest-indicators-v3",
+      "name": "BLS — Principal Federal Economic Indicators (Latest)",
+      "url": "https://www.bls.gov/feed/bls_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 0
+    },
+    {
+      "id": "bls-cpi-latest-v3",
+      "name": "BLS — CPI (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/cpi_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 1
+    },
+    {
+      "id": "bls-cps-laborforce-v3",
+      "name": "BLS — Labor Force (CPS) (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/cps_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 1
+    },
+    {
+      "id": "bls-ces-employment-v3",
+      "name": "BLS — Employment (CES) (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/ces_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 1
+    },
+    {
+      "id": "bls-jolts-latest-v3",
+      "name": "BLS — JOLTS (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/jlt_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 1
+    },
+    {
+      "id": "bls-ppi-latest-v3",
+      "name": "BLS — PPI (Latest Numbers)",
+      "url": "https://www.bls.gov/feed/ppi_latest.rss",
+      "error": "HTTP 403",
+      "carriedForward": 1
+    },
+    {
+      "id": "ftc-press-release-v3",
+      "name": "FTC — Press Releases (RSS)",
+      "url": "https://www.ftc.gov/feeds/press-release.xml",
+      "error": "HTTP 404",
+      "carriedForward": 10
+    },
+    {
+      "id": "ftc-press-release-competition-v3",
+      "name": "FTC — Press Releases (Competition) (RSS)",
+      "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+      "error": "HTTP 404",
+      "carriedForward": 17
+    },
+    {
+      "id": "fda-biologics",
+      "name": "FDA Biologics Updates",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/biologics/rss.xml",
+      "error": "HTTP 404",
+      "carriedForward": 20
+    },
+    {
+      "id": "fda-press-releases",
+      "name": "FDA Press Announcements",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "error": "HTTP 404",
+      "carriedForward": 20
+    },
+    {
+      "id": "mayo-clinic-news-network",
+      "name": "Mayo Clinic News Network",
+      "url": "https://newsnetwork.mayoclinic.org/feed/",
+      "error": "HTTP 403",
+      "carriedForward": 10
     }
   ]
 }
