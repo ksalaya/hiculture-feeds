@@ -1,17 +1,24 @@
 {
-  "generatedAt": "2026-12-18T16:16:14.529Z",
-  "durationSeconds": 16.4,
+  "generatedAt": "2026-12-19T15:29:30.221Z",
+  "durationSeconds": 27.6,
   "feedsTotal": 168,
-  "feedsOk": 142,
-  "feedsFailed": 26,
-  "itemsTotal": 2447,
-  "itemsCarriedForward": 264,
-  "droppedDuplicates": 315,
+  "feedsOk": 130,
+  "feedsFailed": 38,
+  "itemsTotal": 2458,
+  "itemsCarriedForward": 494,
+  "droppedDuplicates": 249,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 250,
+  "droppedOlderThan120Days": 235,
   "perSourceCap": 30,
-  "feedJsonBytes": 1746253,
+  "feedJsonBytes": 1754573,
   "failures": [
+    {
+      "id": "apa-blog",
+      "name": "APA Blog",
+      "url": "https://blog.apaonline.org/feed/",
+      "error": "HTTP 429",
+      "carriedForward": 5
+    },
     {
       "id": "gutenberg-new",
       "name": "Project Gutenberg (New eBooks)",
@@ -30,15 +37,8 @@
       "id": "research-catalogue",
       "name": "Research Catalogue",
       "url": "https://www.researchcatalogue.net/feed",
-      "error": "response exceeds 3145728 bytes",
+      "error": "timeout after 20s",
       "carriedForward": 0
-    },
-    {
-      "id": "hi-fructose",
-      "name": "Hi-Fructose",
-      "url": "https://hifructose.com/feed/",
-      "error": "HTTP 429",
-      "carriedForward": 18
     },
     {
       "id": "juxtapoz",
@@ -53,6 +53,90 @@
       "url": "https://archpaper.com/feed",
       "error": "HTTP 403",
       "carriedForward": 10
+    },
+    {
+      "id": "utah-appellate-opinions",
+      "name": "Utah Supreme Court & Court of Appeals Opinions",
+      "url": "https://legacy.utcourts.gov/rss/opinions/index.xml",
+      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
+      "carriedForward": 1
+    },
+    {
+      "id": "arxiv-astro-ph",
+      "name": "arXiv (Astrophysics)",
+      "url": "https://rss.arxiv.org/rss/astro-ph",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 30
+    },
+    {
+      "id": "arxiv-astro-ph-co",
+      "name": "arXiv (Cosmology & Nongalactic Astrophysics)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.CO",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 22
+    },
+    {
+      "id": "arxiv-astro-ph-ep",
+      "name": "arXiv (Earth & Planetary Astrophysics)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.EP",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 20
+    },
+    {
+      "id": "arxiv-astro-ph-ga",
+      "name": "arXiv (Astrophysics of Galaxies)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.GA",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 19
+    },
+    {
+      "id": "arxiv-astro-ph-he",
+      "name": "arXiv (High Energy Astrophysical Phenomena)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.HE",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 22
+    },
+    {
+      "id": "arxiv-astro-ph-im",
+      "name": "arXiv (Instrumentation & Methods for Astrophysics)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.IM",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 14
+    },
+    {
+      "id": "arxiv-astro-ph-sr",
+      "name": "arXiv (Solar & Stellar Astrophysics)",
+      "url": "https://rss.arxiv.org/rss/astro-ph.SR",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 11
+    },
+    {
+      "id": "arxiv-quant-ph",
+      "name": "arXiv Quantum Physics Preprints",
+      "url": "https://rss.arxiv.org/rss/quant-ph",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 30
+    },
+    {
+      "id": "arxiv-q-bio",
+      "name": "arXiv Quantitative Biology Preprints",
+      "url": "https://rss.arxiv.org/rss/q-bio",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 29
+    },
+    {
+      "id": "arxiv-stat-ml",
+      "name": "arXiv Statistical Machine Learning Preprints",
+      "url": "https://rss.arxiv.org/rss/stat.ML",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 30
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv Artificial Intelligence Preprints",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 29
     },
     {
       "id": "justia-ca-supreme-opinions",
@@ -132,11 +216,11 @@
       "carriedForward": 1
     },
     {
-      "id": "doj-antitrust-news-rss-v3",
-      "name": "DOJ Antitrust Division — News (RSS)",
-      "url": "https://www.justice.gov/news/rss?field_component=376&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video",
+      "id": "cfpb-newsroom-v3",
+      "name": "CFPB — Newsroom (RSS)",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
       "error": "HTTP 403",
-      "carriedForward": 20
+      "carriedForward": 6
     },
     {
       "id": "ftc-press-release-v3",
