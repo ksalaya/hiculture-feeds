@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T15:29:30.221Z",
-  "durationSeconds": 27.6,
+  "generatedAt": "2026-12-20T15:42:18.775Z",
+  "durationSeconds": 21.7,
   "feedsTotal": 168,
-  "feedsOk": 130,
-  "feedsFailed": 38,
-  "itemsTotal": 2458,
-  "itemsCarriedForward": 494,
-  "droppedDuplicates": 249,
+  "feedsOk": 131,
+  "feedsFailed": 37,
+  "itemsTotal": 2440,
+  "itemsCarriedForward": 487,
+  "droppedDuplicates": 251,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 235,
+  "droppedOlderThan120Days": 267,
   "perSourceCap": 30,
-  "feedJsonBytes": 1754573,
+  "feedJsonBytes": 1740939,
   "failures": [
     {
       "id": "apa-blog",
@@ -55,10 +55,10 @@
       "carriedForward": 10
     },
     {
-      "id": "utah-appellate-opinions",
-      "name": "Utah Supreme Court & Court of Appeals Opinions",
-      "url": "https://legacy.utcourts.gov/rss/opinions/index.xml",
-      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
+      "id": "cafc-opinions",
+      "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
+      "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
+      "error": "no items parsed (content-type application/rss+xml)",
       "carriedForward": 1
     },
     {
@@ -216,13 +216,6 @@
       "carriedForward": 1
     },
     {
-      "id": "cfpb-newsroom-v3",
-      "name": "CFPB — Newsroom (RSS)",
-      "url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
-      "error": "HTTP 403",
-      "carriedForward": 6
-    },
-    {
       "id": "ftc-press-release-v3",
       "name": "FTC — Press Releases (RSS)",
       "url": "https://www.ftc.gov/feeds/press-release.xml",
@@ -234,7 +227,7 @@
       "name": "FTC — Press Releases (Competition) (RSS)",
       "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
       "error": "HTTP 404",
-      "carriedForward": 16
+      "carriedForward": 15
     },
     {
       "id": "nih-news-releases",
