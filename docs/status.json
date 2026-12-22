@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T19:50:16.481Z",
-  "durationSeconds": 21.7,
+  "generatedAt": "2026-12-22T17:34:43.923Z",
+  "durationSeconds": 26.1,
   "feedsTotal": 168,
-  "feedsOk": 157,
-  "feedsFailed": 11,
-  "itemsTotal": 2437,
-  "itemsCarriedForward": 127,
-  "droppedDuplicates": 343,
+  "feedsOk": 155,
+  "feedsFailed": 13,
+  "itemsTotal": 2468,
+  "itemsCarriedForward": 134,
+  "droppedDuplicates": 291,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 259,
+  "droppedOlderThan120Days": 273,
   "perSourceCap": 30,
-  "feedJsonBytes": 1740430,
+  "feedJsonBytes": 1762128,
   "failures": [
     {
       "id": "gutenberg-new",
@@ -30,15 +30,8 @@
       "id": "research-catalogue",
       "name": "Research Catalogue",
       "url": "https://www.researchcatalogue.net/feed",
-      "error": "response exceeds 3145728 bytes",
-      "carriedForward": 0
-    },
-    {
-      "id": "hi-fructose",
-      "name": "Hi-Fructose",
-      "url": "https://hifructose.com/feed/",
       "error": "timeout after 20s",
-      "carriedForward": 18
+      "carriedForward": 0
     },
     {
       "id": "juxtapoz",
@@ -69,6 +62,13 @@
       "carriedForward": 10
     },
     {
+      "id": "nature-biotechnology-aop-v4",
+      "name": "Nature Biotechnology — Advance Online",
+      "url": "https://www.nature.com/nbt/journal/vaop/ncurrent/rss.rdf",
+      "error": "got an HTML page, not a feed (bot block or moved feed?)",
+      "carriedForward": 6
+    },
+    {
       "id": "nih-news-releases",
       "name": "NIH News Releases",
       "url": "https://www.nih.gov/news-releases/feed.xml",
@@ -88,6 +88,20 @@
       "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
       "error": "HTTP 403",
       "carriedForward": 27
+    },
+    {
+      "id": "plos-medicine",
+      "name": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/feed/atom",
+      "error": "timeout after 20s",
+      "carriedForward": 1
+    },
+    {
+      "id": "courtlistener-scotus",
+      "name": "U.S. Supreme Court Opinions (CourtListener)",
+      "url": "https://www.courtlistener.com/feed/court/scotus/",
+      "error": "timeout after 20s",
+      "carriedForward": 18
     }
   ]
 }
