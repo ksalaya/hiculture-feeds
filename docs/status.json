@@ -1,17 +1,24 @@
 {
-  "generatedAt": "2026-12-23T17:20:56.016Z",
-  "durationSeconds": 21.6,
+  "generatedAt": "2026-12-24T17:17:26.908Z",
+  "durationSeconds": 21.7,
   "feedsTotal": 168,
-  "feedsOk": 157,
-  "feedsFailed": 11,
-  "itemsTotal": 2476,
-  "itemsCarriedForward": 125,
-  "droppedDuplicates": 349,
+  "feedsOk": 153,
+  "feedsFailed": 15,
+  "itemsTotal": 2451,
+  "itemsCarriedForward": 141,
+  "droppedDuplicates": 336,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 224,
+  "droppedOlderThan120Days": 227,
   "perSourceCap": 30,
-  "feedJsonBytes": 1768840,
+  "feedJsonBytes": 1749227,
   "failures": [
+    {
+      "id": "apa-blog",
+      "name": "APA Blog",
+      "url": "https://blog.apaonline.org/feed/",
+      "error": "HTTP 429",
+      "carriedForward": 5
+    },
     {
       "id": "gutenberg-new",
       "name": "Project Gutenberg (New eBooks)",
@@ -55,6 +62,13 @@
       "carriedForward": 10
     },
     {
+      "id": "cafc-opinions",
+      "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
+      "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 1
+    },
+    {
       "id": "justia-ca-supreme-opinions",
       "name": "Justia (CA Supreme Court Opinion Summaries)",
       "url": "https://californiasupremecourtopinions.justia.com/feed/",
@@ -69,6 +83,13 @@
       "carriedForward": 10
     },
     {
+      "id": "nature-biotechnology-aop-v4",
+      "name": "Nature Biotechnology — Advance Online",
+      "url": "https://www.nature.com/nbt/journal/vaop/ncurrent/rss.rdf",
+      "error": "HTTP 503",
+      "carriedForward": 6
+    },
+    {
       "id": "nih-news-releases",
       "name": "NIH News Releases",
       "url": "https://www.nih.gov/news-releases/feed.xml",
@@ -81,6 +102,13 @@
       "url": "https://www.nih.gov/nih-research-matters/feed.xml",
       "error": "HTTP 403",
       "carriedForward": 10
+    },
+    {
+      "id": "nature-medicine",
+      "name": "Nature Medicine",
+      "url": "https://www.nature.com/nm.rss",
+      "error": "HTTP 503",
+      "carriedForward": 4
     },
     {
       "id": "annals-internal-medicine",
