@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T17:17:26.908Z",
+  "generatedAt": "2026-12-25T17:15:07.610Z",
   "durationSeconds": 21.7,
   "feedsTotal": 168,
-  "feedsOk": 153,
-  "feedsFailed": 15,
-  "itemsTotal": 2451,
-  "itemsCarriedForward": 141,
-  "droppedDuplicates": 336,
+  "feedsOk": 150,
+  "feedsFailed": 18,
+  "itemsTotal": 2452,
+  "itemsCarriedForward": 178,
+  "droppedDuplicates": 314,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 227,
+  "droppedOlderThan120Days": 221,
   "perSourceCap": 30,
-  "feedJsonBytes": 1749227,
+  "feedJsonBytes": 1751173,
   "failures": [
     {
       "id": "apa-blog",
@@ -62,6 +62,13 @@
       "carriedForward": 10
     },
     {
+      "id": "lawfare",
+      "name": "Lawfare",
+      "url": "https://www.lawfaremedia.org/feeds/articles",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 1
+    },
+    {
       "id": "cafc-opinions",
       "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
       "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
@@ -81,6 +88,13 @@
       "url": "https://californiacourtofappealopinions.justia.com/feed/",
       "error": "HTTP 403",
       "carriedForward": 10
+    },
+    {
+      "id": "nature-biotechnology-subject-v4",
+      "name": "Nature Portfolio — Biotechnology",
+      "url": "https://www.nature.com/subjects/biotechnology.rss",
+      "error": "HTTP 503",
+      "carriedForward": 29
     },
     {
       "id": "nature-biotechnology-aop-v4",
@@ -116,6 +130,13 @@
       "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
       "error": "HTTP 403",
       "carriedForward": 27
+    },
+    {
+      "id": "nature-plants",
+      "name": "Nature Plants",
+      "url": "https://www.nature.com/nplants.rss",
+      "error": "HTTP 503",
+      "carriedForward": 7
     }
   ]
 }
