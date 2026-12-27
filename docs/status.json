@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T16:27:43.895Z",
-  "durationSeconds": 21.7,
+  "generatedAt": "2026-12-27T16:59:01.976Z",
+  "durationSeconds": 21.6,
   "feedsTotal": 168,
-  "feedsOk": 140,
-  "feedsFailed": 28,
-  "itemsTotal": 2449,
-  "itemsCarriedForward": 398,
-  "droppedDuplicates": 264,
+  "feedsOk": 139,
+  "feedsFailed": 29,
+  "itemsTotal": 2452,
+  "itemsCarriedForward": 399,
+  "droppedDuplicates": 263,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 220,
+  "droppedOlderThan120Days": 218,
   "perSourceCap": 30,
-  "feedJsonBytes": 1749067,
+  "feedJsonBytes": 1750789,
   "failures": [
     {
       "id": "apa-blog",
@@ -60,6 +60,13 @@
       "url": "https://archpaper.com/feed",
       "error": "HTTP 403",
       "carriedForward": 10
+    },
+    {
+      "id": "lawfare",
+      "name": "Lawfare",
+      "url": "https://www.lawfaremedia.org/feeds/articles",
+      "error": "no items parsed (content-type application/rss+xml)",
+      "carriedForward": 1
     },
     {
       "id": "cafc-opinions",
