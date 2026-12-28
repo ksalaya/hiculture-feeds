@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-27T16:59:01.976Z",
-  "durationSeconds": 21.6,
+  "generatedAt": "2026-12-28T20:50:40.126Z",
+  "durationSeconds": 20.6,
   "feedsTotal": 168,
-  "feedsOk": 139,
-  "feedsFailed": 29,
-  "itemsTotal": 2452,
-  "itemsCarriedForward": 399,
-  "droppedDuplicates": 263,
+  "feedsOk": 142,
+  "feedsFailed": 26,
+  "itemsTotal": 2461,
+  "itemsCarriedForward": 375,
+  "droppedDuplicates": 264,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 218,
+  "droppedOlderThan120Days": 219,
   "perSourceCap": 30,
-  "feedJsonBytes": 1750789,
+  "feedJsonBytes": 1758046,
   "failures": [
     {
-      "id": "apa-blog",
-      "name": "APA Blog",
-      "url": "https://blog.apaonline.org/feed/",
-      "error": "HTTP 429",
-      "carriedForward": 5
+      "id": "history-today",
+      "name": "History Today",
+      "url": "https://www.historytoday.com/feed/rss.xml",
+      "error": "HTTP 403",
+      "carriedForward": 10
     },
     {
       "id": "gutenberg-new",
@@ -60,20 +60,6 @@
       "url": "https://archpaper.com/feed",
       "error": "HTTP 403",
       "carriedForward": 10
-    },
-    {
-      "id": "lawfare",
-      "name": "Lawfare",
-      "url": "https://www.lawfaremedia.org/feeds/articles",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 1
-    },
-    {
-      "id": "cafc-opinions",
-      "name": "U.S. Court of Appeals (Federal Circuit) Opinions",
-      "url": "https://ecf.cafc.uscourts.gov/n/beam/servlet/TransportRoom?servlet=RSSGenerator",
-      "error": "no items parsed (content-type application/rss+xml)",
-      "carriedForward": 1
     },
     {
       "id": "arxiv-astro-ph",
@@ -200,13 +186,6 @@
       "url": "https://www.nature.com/nm.rss",
       "error": "HTTP 503",
       "carriedForward": 4
-    },
-    {
-      "id": "annals-internal-medicine",
-      "name": "Annals of Internal Medicine",
-      "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
-      "error": "HTTP 403",
-      "carriedForward": 27
     },
     {
       "id": "nature-plants",
