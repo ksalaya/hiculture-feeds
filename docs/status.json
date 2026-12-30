@@ -1,17 +1,31 @@
 {
-  "generatedAt": "2026-12-29T18:04:03.806Z",
-  "durationSeconds": 21.7,
+  "generatedAt": "2026-12-30T21:17:20.153Z",
+  "durationSeconds": 23.1,
   "feedsTotal": 168,
-  "feedsOk": 157,
-  "feedsFailed": 11,
-  "itemsTotal": 2489,
-  "itemsCarriedForward": 126,
-  "droppedDuplicates": 343,
+  "feedsOk": 154,
+  "feedsFailed": 14,
+  "itemsTotal": 2453,
+  "itemsCarriedForward": 119,
+  "droppedDuplicates": 301,
   "droppedLowTrust": 0,
-  "droppedOlderThan120Days": 220,
+  "droppedOlderThan120Days": 218,
   "perSourceCap": 30,
-  "feedJsonBytes": 1775961,
+  "feedJsonBytes": 1747176,
   "failures": [
+    {
+      "id": "scipost-publications",
+      "name": "SciPost Publications",
+      "url": "https://scipost.org/rss/publications/",
+      "error": "network error (UND_ERR_CONNECT_TIMEOUT)",
+      "carriedForward": 10
+    },
+    {
+      "id": "history-today",
+      "name": "History Today",
+      "url": "https://www.historytoday.com/feed/rss.xml",
+      "error": "HTTP 403",
+      "carriedForward": 10
+    },
     {
       "id": "gutenberg-new",
       "name": "Project Gutenberg (New eBooks)",
@@ -69,6 +83,20 @@
       "carriedForward": 10
     },
     {
+      "id": "treasurydirect-announced-auctions-v3",
+      "name": "TreasuryDirect — Auction Announcements",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/announced/rss",
+      "error": "network error (ETIMEDOUT)",
+      "carriedForward": 1
+    },
+    {
+      "id": "treasurydirect-auction-results-v3",
+      "name": "TreasuryDirect — Auction Results",
+      "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned/rss",
+      "error": "network error (ETIMEDOUT)",
+      "carriedForward": 1
+    },
+    {
       "id": "nih-news-releases",
       "name": "NIH News Releases",
       "url": "https://www.nih.gov/news-releases/feed.xml",
@@ -81,13 +109,6 @@
       "url": "https://www.nih.gov/nih-research-matters/feed.xml",
       "error": "HTTP 403",
       "carriedForward": 10
-    },
-    {
-      "id": "annals-internal-medicine",
-      "name": "Annals of Internal Medicine",
-      "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
-      "error": "HTTP 403",
-      "carriedForward": 29
     }
   ]
 }
